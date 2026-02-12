@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.photo {
+  position: absolute;
+  height: 320px;
+  width: 1300px;
+height: 480px;
+}
+
+.top {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+.input {
+  margin-top: 100px;
+  display: flex;
+}
+
+input {
+  padding: 15px;
+  width: 400px;
+  border-radius: 10px;
+}
+
+h1 {
+  color: white;
+}
+
+strong {
+  background-color: black;
+  padding: 11px;
+  padding-right: 20px;
+  margin-left: -8px;
+  padding-bottom: 16px;
+  border-top-right-radius: 7px;
+  border-bottom-right-radius: 7px;
+  border-bottom-left-radius: 7px;
+
+}
+
+.localisation {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 900px;
+  height: 120px;
+  /* augmente la vraie hauteur */
+  padding: 0 20px;
+  /* enlève le padding vertical excessif */
+
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(24, 23, 23, 0.1);
+
+  margin: 20px auto;
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item {
+  flex: 1;
+  text-align: center;
+  position: relative;
+  padding: 0 20px;
+}
+
+.item p {
+  color: #555;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding-bottom: 50px;
+}
+
+/* Trait vertical plus grand et visible */
+.item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -10px;
+  /* commence légèrement au-dessus du texte */
+  height: 100%;
+  /* 120% de la hauteur du parent */
+  width: 2px;
+  background-color: #585757;
+}
+
+
+.localisation {
+  position: relative;
+  /* flottante */
+
+  width: 90%;
+  /* largeur du bloc */
+  max-width: 900px;
+  background-color: #ffffff;
+  height: 120px;
+  /* tu peux augmenter si besoin */
+  padding: 0 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(24, 23, 23, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  /* au-dessus de la carte */
+}
+
+.carte {
+  position: absolute;
+  /* parent pour le bloc flottant */
+  width: 1300px;
+
+  margin-top: -20px;
+  height: 500px;
+  /* hauteur fixe obligatoire pour Leaflet */
+  /* centré horizontalement */
+  border-radius: 12px;
+  overflow: hidden;
+  /* coins arrondis */
+  background-color: transparent;
+}
